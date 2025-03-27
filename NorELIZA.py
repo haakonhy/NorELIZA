@@ -9,30 +9,27 @@ def print_header(nor_prefix=True):
     """
     if nor_prefix:
         header = """
-				N   N  OOO  RRRR   EEEEEEE LL      IIIII ZZZZZ   AAA   
-				NN  N O   O R   R  EE      LL       III     ZZ  AAAAA  
-				N N N O   O RRRR   EEEEE   LL       III    ZZ  AA   AA 
-				N  NN O   O R R    EE      LL       III   ZZ   AAAAAAA 
-				N   N  OOO  R  RR  EEEEEEE LLLLLLL IIIII ZZZZZ AA   AA 
-                
+    N   N  OOO  RRRR   EEEEEEE LL      IIIII ZZZZZ   AAA   
+    NN  N O   O R   R  EE      LL       III     ZZ  AAAAA  
+    N N N O   O RRRR   EEEEE   LL       III    ZZ  AA   AA 
+    N  NN O   O R R    EE      LL       III   ZZ   AAAAAAA 
+    N   N  OOO  R  RR  EEEEEEE LLLLLLL IIIII ZZZZZ AA   AA 
                 """
     else:
         header = """
-                EEEEEEE LL      IIIII ZZZZZ   AAA   
-                EE      LL       III     ZZ  AAAAA  
-                EEEEE   LL       III    ZZ  AA   AA 
-                EE      LL       III   ZZ   AAAAAAA 
-                EEEEEEE LLLLLLL IIIII ZZZZZ AA   AA 
-                                                    
+        EEEEEEE LL      IIIII ZZZZZ   AAA   
+        EE      LL       III     ZZ  AAAAA  
+        EEEEE   LL       III    ZZ  AA   AA 
+        EE      LL       III   ZZ   AAAAAAA 
+        EEEEEEE LLLLLLL IIIII ZZZZZ AA   AA                                  
                 """
-    print(header)
+    print('\n\n\n\n\n\n'+header+'\n\n')
 
 def main():
-    print()
     print_header(nor_prefix=True)
-    time.sleep(1)
+    time.sleep(3)
     print("ELIZA: ", end="")
-    slow_print("Hei, jeg er NorELIZA. Kom til meg med dine problemer.")
+    slow_print("Hei, jeg er ELIZA. En simulert psykolog.")
     
     while True:
         user_input = input("Du: ")
@@ -46,3 +43,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    #https://en.wikipedia.org/wiki/ELIZA#:~:text=modern%20Emacs%20implementations.-,Pseudocode,-%5Bedit%5D
